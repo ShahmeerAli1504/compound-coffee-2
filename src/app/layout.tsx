@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     "The Compound Coffee",
     "Bagman",
   ],
-  alternates: { canonical: "/" },
+  alternates: { canonical: "./" },
   robots: {
     index: true,
     follow: true,
