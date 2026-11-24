@@ -59,11 +59,18 @@ export const SCHEDULE: Record<string, Record<number, Stop[]>> = {
     ],
     21: [{ t: "11:00 AM–12:30 PM", n: "SPCA", a: "75 E Moana Ln" }],
     22: [{ t: "All day", n: "Oddie Blvd", a: "Evergreen Plaza area — 2300 Oddie Blvd" }],
-    24: [{ t: "9:00–10:30 AM", n: "Hopes Clinic", a: "1905 E 4th St" }],
+    24: [
+      { t: "7:00–8:00 AM", n: "Decon Diabetes", a: "4864 Sparks Blvd #100" },
+      { t: "8:30–10:00 AM", n: "Hopes Clinic", a: "1905 E 4th St" },
+      { t: "10:30 AM–12:00 PM", n: "Lemmon Valley Elementary", a: "255 W Patrician Way" },
+    ],
     25: [
       { t: "7:30–9:00 AM", n: "Washoe County Sheriff", a: "911 Parr Blvd" },
       { t: "9:30–11:00 AM", n: "Hopes Clinic", a: "580 W 5th St" },
+      { t: "11:30 AM–1:00 PM", n: "Healthcare Center", a: "21 Locust St" },
     ],
+    26: [{ t: "8:00–11:00 AM", n: "WinCo", a: "2855 Northtowne Ln" }],
+    27: [{ t: "10:00 AM–1:00 PM", n: "Evergreen Plaza", a: "2300 Oddie Blvd" }],
   },
 };
 
