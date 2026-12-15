@@ -77,11 +77,13 @@ export const SCHEDULE: Record<string, Record<number, Stop[]>> = {
       { t: "8:30–9:30 AM", n: "Pyramid Vet", a: "2405 Pyramid Way" },
       { t: "10:00–11:30 AM", n: "Milan", a: "950 Industrial Way" },
       { t: "12:00–1:00 PM", n: "Home Depot", a: "2955 Northtowne Ln" },
+      { t: "5:00–7:00 PM", n: "The Compound After Hours", a: "Downtown Reno — book via the calendar" },
     ],
     15: [
       { t: "8:00–9:30 AM", n: "Pinnacle Medical", a: "5975 S Los Altos Pkwy" },
       { t: "10:00–11:30 AM", n: "Hopes Clinic", a: "1905 E 4th St" },
       { t: "12:00–1:30 PM", n: "WinCo", a: "2855 Northtowne Ln" },
+      { t: "5:00–7:00 PM", n: "The Compound After Hours", a: "Downtown Reno — book via the calendar" },
     ],
     16: [
       { t: "7:00–8:30 AM", n: "Renown", a: "10559 Professional Cir" },
@@ -96,6 +98,7 @@ export const SCHEDULE: Record<string, Record<number, Stop[]>> = {
     18: [
       { t: "9:00–11:00 AM", n: "Van Garder Elementary", a: "Address TBA" },
       { t: "11:30 AM–1:00 PM", n: "Worlds Barbershop", a: "909 S Wells Ave" },
+      { t: "4:00–6:00 PM", n: "The Compound After Hours", a: "Downtown Reno — book via the calendar" },
     ],
     19: [{ t: "9:00 AM–12:00 PM", n: "Home Depot", a: "2955 Northtowne Ln" }],
     20: [{ t: "9:00 AM–12:00 PM", n: "Evergreen Plaza", a: "2300 Oddie Blvd" }],
