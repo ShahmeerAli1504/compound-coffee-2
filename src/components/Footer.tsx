@@ -12,7 +12,7 @@ export function Footer() {
     <footer className="overflow-hidden bg-night pb-8 pt-[90px] text-cream">
       <div
         aria-hidden="true"
-        className="mb-[50px] whitespace-nowrap font-display text-[clamp(4rem,19vw,19rem)] uppercase leading-[.8] tracking-[-.01em] text-transparent [-webkit-text-stroke:2px_var(--color-sky)]"
+        className="mb-[50px] whitespace-nowrap font-display text-[clamp(4rem,19vw,19rem)] uppercase max-lg:text-center max-lg:text-[17vw] max-sm:[-webkit-text-stroke-width:1.5px] leading-[.8] tracking-[-.01em] text-transparent [-webkit-text-stroke:2px_var(--color-sky)]"
       >
         The Compound
       </div>

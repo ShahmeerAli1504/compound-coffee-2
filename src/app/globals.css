@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+/* hero layouts: phones + portrait tablets stack, landscape phones go compact (mirrored in Hero.tsx) */
+@custom-variant stack { @media (max-width: 639px), (max-width: 1023px) and (orientation: portrait) { @slot; } }
+@custom-variant short { @media (min-width: 640px) and (max-height: 500px) and (orientation: landscape) { @slot; } }
+
 /* ==========================================================
    THE COMPOUND COFFEE — "Where coffee is subjective"
    Palette pulled straight off the truck wrap.

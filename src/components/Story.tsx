@@ -22,7 +22,7 @@ const bio = [
 
 export function Story({ teaser = false }: { teaser?: boolean }) {
   return (
-    <section id="story" className="bg-sky pb-[120px] pt-10 text-ink">
+    <section id="story" className="overflow-x-clip bg-sky pb-[120px] pt-10 text-ink">
       <div className="wrap grid items-center gap-16 lg:grid-cols-[.9fr_1.1fr]">
         <Reveal className="relative min-h-[440px] lg:min-h-[540px]">
           <Image

@@ -25,7 +25,7 @@ export function PageHero({
   accent?: string;
 }) {
   return (
-    <section className="relative overflow-hidden bg-night pb-20 pt-40 text-cream max-sm:pb-14 max-sm:pt-32">
+    <section className="relative overflow-hidden bg-night pb-20 pt-40 text-cream max-sm:pb-28 max-sm:pt-32">
       <div className="stars absolute inset-0 animate-twinkle opacity-70" />
       <div className="absolute -inset-x-[10%] -bottom-[40%] h-[80%] bg-[radial-gradient(closest-side,rgba(90,63,176,.5),transparent)] blur-[10px]" />
       <Bag className="absolute -bottom-6 right-[4vw] w-[clamp(90px,12vw,170px)] rotate-12 opacity-90" />
